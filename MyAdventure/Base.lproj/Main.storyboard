@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="lGM-Zr-Jtm">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="qIq-CF-ezl">
+            <objects>
+                <viewController id="lGM-Zr-Jtm" customClass="ViewController" customModule="MyAdventure" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="b1g-Lf-zJk">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.60000002384185791" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Scene1" translatesAutoresizingMaskIntoConstraints="NO" id="zGn-cr-m77">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="ZX6-RS-tBh">
+                                <rect key="frame" x="30" y="30" width="333" height="724"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="6Jg-Ty-4WW">
+                                        <rect key="frame" x="30" y="0.0" width="273" height="260.66666666666669"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="app_logo" translatesAutoresizingMaskIntoConstraints="NO" id="13b-hW-Vfq" userLabel="app_logo">
+                                                <rect key="frame" x="0.0" y="0.0" width="273" height="130.33333333333334"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1we-Ao-l57">
+                                                <rect key="frame" x="0.0" y="130.33333333333331" width="273" height="130.33333333333331"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="23"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="You have woken up on a strange island, hot, dehydrated, and confused. Can you survive!?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="8" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xy9-z8-Kfl">
+                                        <rect key="frame" x="14.666666666666657" y="270.66666666666663" width="304" height="260.66666666666663"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="27"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="K4i-IC-hxN">
+                                        <rect key="frame" x="30" y="541.33333333333337" width="273" height="182.66666666666663"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lmz-Q5-6CY">
+                                                <rect key="frame" x="0.0" y="0.0" width="273" height="84"/>
+                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                                    <backgroundConfiguration key="background" strokeWidth="3">
+                                                        <color key="strokeColor" systemColor="labelColor"/>
+                                                    </backgroundConfiguration>
+                                                    <fontDescription key="titleFontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="23"/>
+                                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="answerSubmitted:" destination="lGM-Zr-Jtm" eventType="touchUpInside" id="8So-Ef-1cv"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Cy0-bX-jBd">
+                                                <rect key="frame" x="0.0" y="99" width="273" height="83.666666666666686"/>
+                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                                    <backgroundConfiguration key="background" strokeWidth="3">
+                                                        <color key="strokeColor" systemColor="labelColor"/>
+                                                    </backgroundConfiguration>
+                                                    <fontDescription key="titleFontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="23"/>
+                                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="answerSubmitted:" destination="lGM-Zr-Jtm" eventType="touchUpInside" id="tYG-W6-fCV"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="xy9-z8-Kfl" firstAttribute="height" secondItem="6Jg-Ty-4WW" secondAttribute="height" id="5Ny-7w-UUW"/>
+                                    <constraint firstAttribute="trailing" secondItem="K4i-IC-hxN" secondAttribute="trailing" constant="30" id="Sf7-k7-F4Q"/>
+                                    <constraint firstAttribute="trailing" secondItem="6Jg-Ty-4WW" secondAttribute="trailing" constant="30" id="cFn-R7-Cnr"/>
+                                    <constraint firstItem="K4i-IC-hxN" firstAttribute="height" secondItem="6Jg-Ty-4WW" secondAttribute="height" multiplier="0.7" id="cLd-Me-gih"/>
+                                    <constraint firstItem="6Jg-Ty-4WW" firstAttribute="leading" secondItem="ZX6-RS-tBh" secondAttribute="leading" constant="30" id="hsT-2k-qrW"/>
+                                    <constraint firstItem="K4i-IC-hxN" firstAttribute="leading" secondItem="ZX6-RS-tBh" secondAttribute="leading" constant="30" id="r3E-wo-PjQ"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="UCY-cB-bgC"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="UCY-cB-bgC" firstAttribute="bottom" secondItem="ZX6-RS-tBh" secondAttribute="bottom" constant="30" id="BFG-0m-wMa"/>
+                            <constraint firstItem="ZX6-RS-tBh" firstAttribute="leading" secondItem="b1g-Lf-zJk" secondAttribute="leading" constant="30" id="Bzt-pU-J0Q"/>
+                            <constraint firstItem="zGn-cr-m77" firstAttribute="leading" secondItem="b1g-Lf-zJk" secondAttribute="leading" id="CZD-1t-N7f"/>
+                            <constraint firstAttribute="bottom" secondItem="zGn-cr-m77" secondAttribute="bottom" id="HpA-D6-xic"/>
+                            <constraint firstItem="zGn-cr-m77" firstAttribute="top" secondItem="b1g-Lf-zJk" secondAttribute="top" id="PhA-2k-SI0"/>
+                            <constraint firstItem="UCY-cB-bgC" firstAttribute="trailing" secondItem="ZX6-RS-tBh" secondAttribute="trailing" constant="30" id="TbD-lZ-o7Z"/>
+                            <constraint firstItem="zGn-cr-m77" firstAttribute="trailing" secondItem="b1g-Lf-zJk" secondAttribute="trailing" id="ZVr-RS-HVh"/>
+                            <constraint firstItem="ZX6-RS-tBh" firstAttribute="top" secondItem="b1g-Lf-zJk" secondAttribute="top" constant="30" id="dRC-ET-SUd"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="background" destination="zGn-cr-m77" id="p0p-kB-bsP"/>
+                        <outlet property="buttonOne" destination="lmz-Q5-6CY" id="vIy-IA-XtJ"/>
+                        <outlet property="buttonTwo" destination="Cy0-bX-jBd" id="Op3-zq-D6x"/>
+                        <outlet property="questionLabel" destination="xy9-z8-Kfl" id="sMV-me-iCB"/>
+                        <outlet property="scoreLabel" destination="1we-Ao-l57" id="TCl-ta-mKq"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0Q2-S7-OUb" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="112.21374045801527" y="-2.1126760563380285"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Scene1" width="341.33334350585938" height="512"/>
+        <image name="app_logo" width="341.33334350585938" height="341.33334350585938"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
